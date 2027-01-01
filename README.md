@@ -17,7 +17,7 @@
 **Straight from GitHub, through jsDelivr:**
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/SyedSaribSultan/sarib-pixel-icons@v1.0.0/svg/heart.svg" width="50" height="50" alt="">
+<img src="https://cdn.jsdelivr.net/gh/SyedSaribSultan/sarib-pixel-icons@v1.0.1/svg/heart.svg" width="50" height="50" alt="">
 ```
 
 **With icon tools that read Iconify JSON.** The whole set is in `icons.json`, with the prefix `sarib-pixel`.
