@@ -19,7 +19,7 @@
     "url": "git+https://github.com/SyedSaribSultan/sarib-pixel-icons.git"
   },
   "bugs": "https://github.com/SyedSaribSultan/sarib-pixel-icons/issues",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "CC-BY-4.0",
   "author": "Syed Sarib Sultan (https://syedsarib.com)",
   "exports": {
     "./svg/*": "./svg/*",
@@ -31,7 +31,7 @@
     "svg",
     "icons.json",
     "meta.json",
-    "LICENSE",
+    "NOTICE.md",
     "LICENSE-lucide.txt"
   ]
 }
