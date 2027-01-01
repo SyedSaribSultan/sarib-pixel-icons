@@ -14,6 +14,16 @@
 <img src="svg/heart.svg" width="50" height="50" alt="">
 ```
 
+**From npm:**
+
+```sh
+npm install sarib-pixel-icons
+```
+
+```js
+import heart from "sarib-pixel-icons/svg/heart.svg"; // the file's address, in Vite and most bundlers
+```
+
 **Straight from GitHub, through jsDelivr:**
 
 ```html
