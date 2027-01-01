@@ -1,0 +1,37 @@
+{
+  "name": "sarib-pixel-icons",
+  "version": "1.0.0",
+  "description": "1,879 pixel art icons in flat 8-bit colour, as SVG. Every Lucide icon, redrawn on a 23x23 grid.",
+  "keywords": [
+    "pixel-art",
+    "pixel-icons",
+    "icons",
+    "svg",
+    "8-bit",
+    "retro",
+    "lucide",
+    "game-ui",
+    "iconify"
+  ],
+  "homepage": "https://syedsarib.com/libraries/pixel-icons",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SyedSaribSultan/sarib-pixel-icons.git"
+  },
+  "bugs": "https://github.com/SyedSaribSultan/sarib-pixel-icons/issues",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Syed Sarib Sultan (https://syedsarib.com)",
+  "exports": {
+    "./svg/*": "./svg/*",
+    "./icons.json": "./icons.json",
+    "./meta.json": "./meta.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "svg",
+    "icons.json",
+    "meta.json",
+    "LICENSE",
+    "LICENSE-lucide.txt"
+  ]
+}
